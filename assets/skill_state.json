@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "policy": {
+    "network_enabled": false,
+    "require_checksum": true,
+    "require_schema_validation": true,
+    "auto_rollback_on_failure": true
+  },
+  "writable_targets": [
+    "assets/polish_templates.md",
+    "references/polish-playbooks.md",
+    "references/style-adaptation.md"
+  ],
+  "locked_targets": [
+    "scripts/",
+    "../dialogue-defense-guard/"
+  ],
+  "iteration_log": []
+}
