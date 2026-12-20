@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "policy": {
     "network_enabled": false,
     "require_checksum": true,
@@ -15,5 +15,13 @@
     "scripts/",
     "../dialogue-defense-guard/"
   ],
-  "iteration_log": []
+  "iteration_log": [
+    {
+      "version": "2.0.0",
+      "at": "2026-12-20",
+      "actor": "monorepo-baseline",
+      "note": "major 主版本重定线：归档为 GitHub monorepo 基线；沉淀润色模板、风格手册与守卫用例。",
+      "tests": "pass (polisher 36 OK)"
+    }
+  ]
 }
